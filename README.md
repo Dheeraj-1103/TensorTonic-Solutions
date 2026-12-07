@@ -34,6 +34,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Implement Sigmoid in NumPy | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. | https://www.tensortonic.com/problems/sigmoid-numpy |
 | Time-Based Split with a Gap | Split rows into training and validation sets along time, with a gap after the cutoff so labels cannot leak across it. | https://www.tensortonic.com/problems/time-based-split-with-gap |
 | Advance the Agent State |  | https://www.tensortonic.com/projects/react-agent/react-advance-state |
+| Authorize a Tool Call |  | https://www.tensortonic.com/projects/react-agent/react-authorize-tool |
 | Dispatch a Tool Call |  | https://www.tensortonic.com/projects/react-agent/react-dispatch-tool |
 | Parse a ReAct Step |  | https://www.tensortonic.com/projects/react-agent/react-parse-step |
 | Run the ReAct Loop |  | https://www.tensortonic.com/projects/react-agent/react-run-loop |
