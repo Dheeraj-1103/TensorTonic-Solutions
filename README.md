@@ -36,6 +36,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Advance the Agent State |  | https://www.tensortonic.com/projects/react-agent/react-advance-state |
 | Authorize a Tool Call |  | https://www.tensortonic.com/projects/react-agent/react-authorize-tool |
 | Dispatch a Tool Call |  | https://www.tensortonic.com/projects/react-agent/react-dispatch-tool |
+| Evaluate an Agent Trajectory |  | https://www.tensortonic.com/projects/react-agent/react-evaluate-trajectory |
 | Parse a ReAct Step |  | https://www.tensortonic.com/projects/react-agent/react-parse-step |
 | Run the ReAct Loop |  | https://www.tensortonic.com/projects/react-agent/react-run-loop |
 | KDA Recurrence | Implement Kimi K3's KDA recurrence with gated state updates, normalized queries and keys, and ordered token readouts. | https://www.tensortonic.com/research/kimik3/k3-kda-recurrence |
